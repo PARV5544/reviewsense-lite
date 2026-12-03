@@ -1,0 +1,11 @@
+id,review,expected_sentiment,expected_score
+R01,"Battery life is amazing and the OLED display is crisp and fast.",Positive,4.400
+R02,"Phone overheats quickly, camera is blurry, and battery drain is terrible.",Negative,-6.900
+R03,"Delivered on time. Standard packaging, average sound quality.",Neutral,0.000
+R04,"Not bad at all, performance is smooth and reliable for daily tasks.",Positive,3.900
+R05,"Superb build quality, fast charging, and worth every rupee.",Positive,4.500
+R06,"Worst purchase ever. Screen crashes and touch response is laggy.",Negative,-5.700
+R07,"Camera is okay for daylight; battery lasts about one day.",Neutral,0.000
+R08,"Build feels cheap and speaker volume is not good.",Negative,-2.260
+R09,"Display brightness is impressive and software feels very clean.",Positive,2.600
+R10,"Defective charging port out of the box, completely disappointed.",Negative,-3.900
